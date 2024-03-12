@@ -1,0 +1,3 @@
+- [Home](Home)
+- Examples
+  - [Adding Flatpaks](Adding-Flatpak-Examples)
