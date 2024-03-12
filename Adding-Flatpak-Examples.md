@@ -1,4 +1,4 @@
-## Directly entering refs
+## Directly using refs
 Action:
 ```yaml
 - name: Build ISO
