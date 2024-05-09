@@ -3,9 +3,9 @@ Welcome to the build-container-installer wiki!
 ## Index
 
 - Development
-  - [Using the Makefile](Development_Makefile.md)
-  - [Using the Container](Development_Container.md)
-  - [Using the VSCode Dev Container](Development_VSCode.md)
+  - [Using the Makefile](Development/Makefile)
+  - [Using the Container](Development/Container)
+  - [Using the VSCode Dev Container](Development/VSCode)
 
 - Examples
-  - [Adding Flatpaks](Examples_Adding-Flatpak)
+  - [Adding Flatpaks](Examples/Adding-Flatpak)
