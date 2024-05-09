@@ -4,4 +4,4 @@ The Makefile contains all of the commands that are run in the action. There are 
 
 `make install-deps` can be used to install the necessary packages
 
-See [Inputs](./../..#Inputs) for information about the available parameters. All variable should be specified CAPITALIZED.
+See [Inputs](./..#Inputs) for information about the available parameters. All variable should be specified CAPITALIZED.
