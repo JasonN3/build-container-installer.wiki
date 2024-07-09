@@ -5,4 +5,4 @@
   - [Using the VSCode Dev Container](Development_VSCode)
 
 - Examples
-  - [Adding Flatpaks](Examples_Adding-Flatpak)
+  - [Adding Flatpaks](Examples_Adding-Flatpaks)
