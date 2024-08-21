@@ -1,8 +1,10 @@
-- [Home](Home)
+- [Home](home)
 - Development
-  - [Using the Makefile](Development_Makefile)
-  - [Using the Container](Development_Container)
-  - [Using the VSCode Dev Container](Development_VSCode)
+  - [Using the Makefile](development_makefile)
+  - [Using the Container](development_container)
+  - [Using the VSCode Dev Container](development_vscode)
 
 - Examples
-  - [Adding Flatpaks](Examples_Adding-Flatpaks)
+  - [Adding Flatpaks](examples_adding-flatpaks)
+
+- [Known Errors](known_errors)
