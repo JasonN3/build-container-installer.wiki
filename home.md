@@ -2,6 +2,7 @@ Welcome to the build-container-installer wiki!
 
 ## Index
 
+- [Usage](usage)
 - Development
   - [Using the Makefile](development_makefile)
   - [Using the Container](development_container)

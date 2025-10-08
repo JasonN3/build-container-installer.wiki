@@ -1,4 +1,5 @@
 - [Home](home)
+- [Usage](usage)
 - Development
   - [Using the Makefile](development_makefile)
   - [Using the Container](development_container)
